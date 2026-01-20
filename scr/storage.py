@@ -20,6 +20,6 @@ class FileHandle:
                     resume_list.append({'label': category, 'feature': content})
             return resume_list
 
-file = FileHandle(file_path = 'Data/UpdatedResumeDataSet.csv')
-data = file.readfile()
-print(data[0])
+
+if __name__ == '__main__':
+    pass
