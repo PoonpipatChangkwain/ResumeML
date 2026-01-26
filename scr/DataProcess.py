@@ -15,6 +15,8 @@ class CleanData:
             return text
         self.data['Resume'] = self.data['Resume'].apply(remove_special_characters)
         return self
+    def embed_text(self):
+        
     def get_data(self):
         return self.data
     
